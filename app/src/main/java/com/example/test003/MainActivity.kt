@@ -28,6 +28,7 @@ class MainActivity : AppCompatActivity() {
         R.drawable.ic_lion, R.drawable.ic_tiger, R.drawable.ic_monkey,
         R.drawable.ic_dog, R.drawable.ic_cat, R.drawable.ic_elephant
     )
+
     private lateinit var listView: ListView
     private lateinit var tvTest: TextView  // 实验3：测试文本
 
@@ -38,7 +39,7 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
-
+        title = "Menutest"
 
         // 实验1：初始化ListView
         initListView()
